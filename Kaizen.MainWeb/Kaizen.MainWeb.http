@@ -1,0 +1,6 @@
+@Kaizen.MainWeb_HostAddress = http://localhost:5212
+
+GET {{Kaizen.MainWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
